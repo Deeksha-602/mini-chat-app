@@ -52,8 +52,8 @@ mini_chat/
 │
 ├── server_running.png
 ├── login_window.png
-├── chat_window1.png
-├── chat_window2.png
+├── chat_user1.png
+├── chat_user2.png
 │
 └── README.md
 ```
@@ -120,13 +120,13 @@ Open multiple clients to test multi-user chat.
 
 ### 💬 Chat Window - User 1
 
-![Chat Window 1](chat_window1.png)
+![Chat user 1](chat_user1.png)
 
 ---
 
 ### 💬 Chat Window - User 2
 
-![Chat Window 2](chat_window2.png)
+![Chat user 2](chat_user2.png)
 
 ---
 
